@@ -65,7 +65,7 @@ Anything you upload lives in `assets/` and is served from the site's root.
 ## What the folder actually holds
 %% sitetile: gallery cols=3 %%
 ### ir/
-Seven markdown files: five pages and the two config files, `_site.md` and `_theme.md`.
+Every page as a markdown file, plus the two config files, `_site.md` and `_theme.md`.
 ### theme.css
 One block of CSS custom properties, compiled from the tokens in `_theme.md`.
 ### assets/
@@ -79,7 +79,7 @@ You write this:
 ## What the folder actually holds
 %% sitetile: gallery cols=3 %%
 ### ir/
-Seven markdown files: five pages and the two config files, `_site.md` and `_theme.md`.
+Every page as a markdown file, plus the two config files, `_site.md` and `_theme.md`.
 ### theme.css
 One block of CSS custom properties, compiled from the tokens in `_theme.md`.
 ### assets/
