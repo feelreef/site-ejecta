@@ -115,14 +115,17 @@ surface-tide: #e4f5f3
 }
 .rf-header-cta:hover { background: #a83a20; }
 @media (max-width: 40rem) {
-  .rf-logo-img { height: 28px; width: auto; }
-  .rf-header { gap: 0.75rem; }
-  .rf-header-cta { margin-left: auto; padding: 0.35rem 0.8rem; font-size: 0.85rem; }
+  /* Sized with room to spare, so the header stays on one row while the web font is still arriving. */
+  .rf-logo-img { height: 22px; width: auto; }
+  .rf-header { gap: 0.5rem; }
+  .rf-header-cta { margin-left: auto; padding: 0.3rem 0.7rem; font-size: 0.8rem; white-space: nowrap; }
   .st-hero > p { font-size: 1rem; }
   .st-hero-art img { max-width: 21rem; }
   .st-hero-marquee { opacity: 0.03; }
   .st-cta { border-radius: 0; }
 }
+
+@media (max-width: 21rem) { .rf-header-cta { display: none; } }
 
 /* Code: dark blocks give the page rhythm; inline code gets a quiet tint. */
 pre.st-code {
