@@ -99,6 +99,9 @@ surface-tide: #e4f5f3
 .st-prose > pre { max-width: 52rem; }
 .st-form { max-width: 40rem; }
 
+/* Links in running text use the deeper teal, which is readable on the pale page. */
+.st-prose a, .st-cell a, .st-gal-cell a, .st-car-cell a, .st-person a, .st-tl-body a { color: #0d7883; }
+
 /* A short coral rule opens each written section. */
 .st-prose > h2::before {
   content: ""; display: block; width: 2.5rem; height: 4px; border-radius: 2px;
