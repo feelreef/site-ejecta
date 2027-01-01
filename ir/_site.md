@@ -11,7 +11,14 @@ theme-color-dark: #12212f
 icon-color: #ff7a5c
 fonts: https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Young+Serif&display=swap
 theme: ejecta
-nav: Home / | How to leave /leaving-reef | Demo /demo | Corals /corals | Questions /faq
+nav: |
+  - Home /
+  - How to leave /leaving-reef
+  - See it work /demo
+    - Demo /demo
+    - Every coral /corals
+    - Plain markdown /markdown
+  - Questions /faq
 header-cta: Clone this site=https://github.com/feelreef/site-ejecta
 footer: How to leave /leaving-reef | Demo /demo | Corals /corals | Questions /faq | This site's repo https://github.com/feelreef/site-ejecta | Renderer (MIT) https://github.com/CVERInc/tile | feelreef.com https://feelreef.com
 copyright: REEF with Ejecta, from feelreef
