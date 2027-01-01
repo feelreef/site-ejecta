@@ -20,4 +20,5 @@ header-sticky: true
 card: flat
 cell-cta: off
 header: translucent
+og-cards: true
 ---
