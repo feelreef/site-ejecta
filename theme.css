@@ -81,6 +81,7 @@ pre.st-code code { font-size: inherit; line-height: inherit; }
 pre.st-code .st-com { opacity: 1; color: #8fb3bb; }
 pre.st-code .st-str { color: #7fd6df; }
 pre.st-code .st-mk { color: #8fb3bb; }
+pre.st-code .st-num { color: #f2b79f; }
 pre.st-code:has(code.language-markdown) { white-space: pre-wrap; overflow-wrap: anywhere; }
 :not(pre) > span.st-code {
   font-family: ui-monospace, SFMono-Regular, Menlo, "Roboto Mono", monospace;
