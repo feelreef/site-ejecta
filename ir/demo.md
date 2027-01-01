@@ -42,7 +42,7 @@ A `##` heading opens a section, the `%%` line names its layout, and everything u
 
 ## Rebuild this site yourself {#rebuild}
 %% sitetile: prose %%
-Not a page *like* this one — this one, from the same seven files feelreef builds from:
+Not a page *like* this one — this one, from the same files feelreef builds from:
 
 ```sh
 git clone https://github.com/feelreef/site-ejecta
@@ -53,7 +53,7 @@ cd tile/packages/sitetile/astro
 rm -rf content/* blog/*     # its own demo pages
 
 # your pages, plus _site.md and _theme.md
-cp "$SITE"/ir/*.md     content/
+cp -R "$SITE"/ir/.    content/
 cp "$SITE"/theme.css   src/themes/ejecta.css
 # everything served from the site root
 cp -R "$SITE"/assets/. public/
