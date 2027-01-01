@@ -35,7 +35,7 @@ gd-fg@dark: #f2f4f7
 gd-nav-panel@dark: #1d2027
 gd-nav-panel-ink@dark: #d9dce2
 gd-soft@dark: #1a1d23
-header: solid
+header: translucent
 header-width: full-bleed
 header-sticky: true
 button: rect
@@ -43,7 +43,7 @@ band: contained
 card: flat
 cell-cta: off
 corner: round
-fonts: https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap
+fonts: https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Young+Serif&display=swap
 ---
 
 ## Custom CSS (leaves born-valid — the structured vocabulary could not express this)
