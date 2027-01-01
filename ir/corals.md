@@ -292,5 +292,3 @@ Every step, with the real file and tool names. [The demo](/demo) rebuilds this s
 ## The one that is missing
 %% sitetile: prose %%
 One coral is left off this wall on purpose: `faq`, the Q&A accordion. On this theme its panels do not take the same card inset as everything above, so the questions on this site are set as a plain `grid` instead — you can see them on [Questions](/faq). The other omission is `embed`, which emits raw HTML verbatim; it is the escape hatch for layouts no coral can express, and using it costs you the portability that the rest of this page is about.
-
-Two rough edges are left in on purpose, because a page claiming to show you every coral is the one place it would be dishonest to hide them. `carousel` with `cols=3` is tight inside a text-width column and tighter still on a phone, and `gallery` with three image-less cards wraps two-and-one. Neither is a build failure; both are simply what these corals do with this content today.
