@@ -6,10 +6,8 @@ title: Demo — this page is its own proof
 ---
 
 ## This page is its own proof
-%% sitetile: hero enter %%
+%% sitetile: hero enter cta="Rebuild it yourself"→#rebuild %%
 Portability is easy to claim and cheap to test. This site is a folder of markdown files, built into static HTML by a renderer anyone can download, read and run. Here is the claim — and here is how you check it without taking our word for any of it.
-
-[Rebuild it yourself](#rebuild) · [Read the manual](/leaving-reef)
 
 ## What built this page
 %% sitetile: prose %%
