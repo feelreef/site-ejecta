@@ -279,6 +279,13 @@ html { scroll-padding-top: 5.5rem; }
 @keyframes ej-rise { from { opacity: 0; transform: translateY(1.5rem); } to { opacity: 1; transform: none; } }
 @keyframes ej-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
+/* A plain timeline is an index: the marker in the display face, the entry beside it, two columns when there is room. */
+.st-timeline:not([data-style]) .st-tl-rows { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 0 2.5rem; max-width: 56rem; margin-top: 1.25rem; }
+.st-timeline:not([data-style]) .st-tl-row { display: grid; grid-template-columns: 2.75rem 1fr; align-items: start; padding: 0.95rem 0; border-top: 1px solid var(--gd-border); }
+.st-timeline:not([data-style]) .st-tl-year { margin: 0; font-family: var(--gd-brand-font); font-size: 1.5rem; line-height: 1.25; color: #c6472a; }
+.st-timeline:not([data-style]) .st-tl-body :where(h3, h4) { margin: 0 0 0.15rem; font-size: 1.1rem; line-height: 1.35; }
+.st-timeline:not([data-style]) .st-tl-body p { margin: 0; color: var(--gd-muted); font-size: 0.97rem; }
+
 /* The roster is body copy, not fine print. */
 .st-person-body { font-size: 0.95rem; }
 .st-person-role { font-size: 0.8rem; }
