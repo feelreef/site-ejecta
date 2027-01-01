@@ -294,6 +294,47 @@ html { scroll-padding-top: 5.5rem; }
 .st-timeline:not([data-style]) .st-tl-body :where(h3, h4) { margin: 0 0 0.15rem; font-size: 1.1rem; line-height: 1.35; }
 .st-timeline:not([data-style]) .st-tl-body p { margin: 0; color: var(--gd-muted); font-size: 0.97rem; }
 
+/* The columned footer: the tagline in the display face on the left, three short lists on the right. */
+.rf-footer:has(.rf-foot) { text-align: left; }
+.rf-foot {
+  max-width: 64rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 3rem);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2.5rem 3rem; align-items: start;
+}
+.rf-foot-tagline { margin: 0 0 0.75rem; max-width: 14ch; color: #fdf6ee; font-family: var(--gd-brand-font); font-size: 1.5rem; line-height: 1.2; }
+.rf-foot-copy { margin: 0; color: #8fb3bb; font-size: 0.85rem; }
+.rf-foot-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+.rf-foot-col { display: flex; flex-direction: column; align-items: flex-start; gap: 0.55rem; }
+.rf-foot-col h4 { margin: 0 0 0.35rem; color: #ff9d7d; font: 800 0.72rem / 1.2 var(--gd-font); letter-spacing: 0.14em; text-transform: uppercase; }
+.rf-foot-col a { text-decoration: none; }
+.rf-foot-col a:hover { text-decoration: underline; }
+@media (max-width: 48rem) {
+  .rf-foot { grid-template-columns: 1fr; }
+  .rf-foot-tagline { max-width: none; }
+  .rf-foot-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* The announcement is a thin strip of the hero's ink above the header. */
+.rf-announce { background: #0f1e2b; color: #dcebee; text-align: center; font-size: 0.875rem; padding: 0.45rem 1rem; }
+.rf-announce a { color: #ffb9a0; font-weight: 700; text-underline-offset: 0.2em; }
+
+/* The dark side: the same night dive, all the way down the page. */
+html[data-theme="dark"] :is(.st-cell, .st-gal-cell, .st-car-cell) { background: var(--gd-surface); box-shadow: 0 0 0 1px var(--gd-border); }
+html[data-theme="dark"] .st-grid[data-cols="1"] .st-cell { background: none; box-shadow: none; }
+html[data-theme="dark"] :is(.st-prose, .st-cell, .st-gal-cell, .st-car-cell, .st-person, .st-tl-body) a { color: #7fd6df; }
+html[data-theme="dark"] :not(pre) > span.st-code { background: rgba(60, 195, 208, 0.16); }
+html[data-theme="dark"] pre.st-code { border-color: #223746; box-shadow: none; }
+html[data-theme="dark"] .st-quote[class*="st-callout-"] { background: #0f2c35; }
+html[data-theme="dark"] .st-quote[class*="st-callout-"] > p:first-child { color: #7fd6df; }
+html[data-theme="dark"] .st-quote.st-callout-tip { background: #11301f; }
+html[data-theme="dark"] .st-quote.st-callout-tip > p:first-child { color: #7fd3a4; }
+html[data-theme="dark"] .st-quote.st-callout-warning { background: #33201b; }
+html[data-theme="dark"] .st-quote.st-callout-warning > p:first-child { color: #ff9d7d; }
+html[data-theme="dark"] .st-table th { background: #0f2c35; }
+html[data-theme="dark"] .st-turn[data-side="right"] .st-bubble { background: #fdf6ee; color: #0f1e2b; border-color: #fdf6ee; }
+html[data-theme="dark"] :is(.st-ord-num, .st-timeline:not([data-style]) .st-tl-year, .st-grid[data-cols="1"] .st-cell::before) { color: #ff8a66; }
+html[data-theme="dark"] .rf-footer { border-top: 1px solid #223746; }
+html[data-theme="dark"] .rf-announce { border-bottom: 1px solid #223746; }
+
 /* The roster is body copy, not fine print. */
 .st-person-body { font-size: 0.95rem; }
 .st-person-role { font-size: 0.8rem; }
