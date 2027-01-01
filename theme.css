@@ -244,6 +244,32 @@ ol:has(> .st-ord-item) { list-style: none; padding-left: 0; margin: 1.25rem 0 0;
 .st-grid .st-cell :where(figure, .st-img) { aspect-ratio: auto; height: auto; }
 .st-grid .st-cell .st-img { width: 100%; object-fit: contain; display: block; }
 
+/* The image wall's columns keep the same gap down as across. */
+.st-cells[data-pack="masonry"] { gap: 1.5rem; }
+.st-cells[data-pack="masonry"] > div { display: flex; flex-direction: column; gap: 1.5rem; }
+
+/* Links inside the page land below the sticky header. */
+html { scroll-padding-top: 5.5rem; }
+
+/* Motion, only for visitors who have not asked for less: pages cross-fade, sections rise as they
+   scroll into view, and a thin bar under the header shows how far down the page you are. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  @view-transition { navigation: auto; }
+  @supports (animation-timeline: view()) {
+    .rf-main section[class^="st-"]:not(.st-hero) {
+      animation: ej-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 30%;
+    }
+    .rf-header::after {
+      content: ""; position: absolute; left: 0; bottom: -1px; width: 100%; height: 3px;
+      background: #c6472a; transform-origin: 0 50%;
+      animation: ej-progress linear both; animation-timeline: scroll(root);
+    }
+  }
+}
+@keyframes ej-rise { from { opacity: 0; transform: translateY(1.5rem); } to { opacity: 1; transform: none; } }
+@keyframes ej-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
 /* The roster is body copy, not fine print. */
 .st-person-body { font-size: 0.95rem; }
 .st-person-role { font-size: 0.8rem; }
