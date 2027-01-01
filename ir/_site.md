@@ -20,7 +20,7 @@ nav: |
     - Plain markdown /markdown
   - Questions /faq
 header-cta: Clone this site=https://github.com/feelreef/site-ejecta
-footer: How to leave /leaving-reef | Demo /demo | Corals /corals | Questions /faq | This site's repo https://github.com/feelreef/site-ejecta | Renderer (MIT) https://github.com/CVERInc/tile | feelreef.com https://feelreef.com
+footer: How to leave /leaving-reef | Demo /demo | Every coral /corals | Plain markdown /markdown | Questions /faq | This site's repo https://github.com/feelreef/site-ejecta | Renderer (MIT) https://github.com/CVERInc/tile | feelreef.com https://feelreef.com
 copyright: REEF with Ejecta, from feelreef
 ai-usage: train
 header-sticky: true
