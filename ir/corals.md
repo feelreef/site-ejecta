@@ -119,7 +119,7 @@ Writes one page's whole markdown and commits it.
 A word in square brackets after a card's title is its badge. `filter=` turns the badges into a row of pills that show one kind at a time, and its value is the label of the pill that shows them all. `more=` adds one link underneath.
 
 ## Six files, at their real proportions
-%% sitetile: grid cards=image pack=masonry cols=3 %%
+%% sitetile: grid cards=image pack=masonry %%
 ### ir/home.md
 ![The first lines of home.md: frontmatter, then two sections, each a heading and a layout line](/tiles/home-md.svg)
 A page. Frontmatter, then sections.
@@ -145,7 +145,7 @@ You write this:
 
 ```markdown
 ## Six files, at their real proportions
-%% sitetile: grid cards=image pack=masonry cols=3 %%
+%% sitetile: grid cards=image pack=masonry %%
 ### ir/home.md
 ![The first lines of home.md](/tiles/home-md.svg)
 A page. Frontmatter, then sections.
