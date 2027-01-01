@@ -3,6 +3,8 @@ sitetile-page: demo
 image: /share.png
 description: This site is built from its own markdown by a public renderer. Here is the claim, and how to check it without taking our word for it.
 title: Demo — this page is its own proof
+cites: updated=gh-commit:CVERInc/tile
+updated: 2027-01-01
 ---
 
 ## This page is its own proof
@@ -71,6 +73,8 @@ Honesty is the point of the site, so here is where the demonstration stops.
 **This site is not the average case.** Its repo was made public deliberately, so that the recipe above has a real thing to clone. Every other feelreef site's repo is private, and its owner gets the same folder out through the tools in the manual instead. What the clone proves is the format and the build — not that your own repo is one command away.
 
 **“The same renderer” is a claim about code, not about bytes.** feelreef builds from its own checkout. The byte-identical check above is one file, on one date, stated so you can repeat it rather than trust it.
+
+**One address differs.** This recipe was last run against both public repos on 1 January 2027, when the renderer's newest commit was dated 2027-01-01. Every English page came out at the address it has here. The Chinese home page came out at `/zh-tw/home/`, where feelreef serves it at `/zh-tw/`: the hosted build has a step the public recipe does not, and that is reported to feelreef rather than papered over.
 
 **The history is not in the clone.** Every edit to this site was a git commit carrying the sentence that asked for it, and that log was squashed to a single root commit when the repo went public. Step ⑤ of the manual says why, and why you should copy yours out before you need it.
 
