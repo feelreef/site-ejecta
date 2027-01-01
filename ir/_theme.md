@@ -241,6 +241,9 @@ section[data-surface="shore"] .st-cell { border-top: 3px solid #c6472a; }
 .st-prose > .st-table { max-width: 52rem; }
 .st-table th { background: #e4f5f3; text-align: left; font-weight: 800; }
 .st-task input { accent-color: #0d7883; }
+/* File names in a table never break mid-word; on a phone the table scrolls sideways instead. */
+.st-table .st-code { white-space: nowrap; }
+@media (max-width: 40rem) { .st-prose > table.st-table { display: block; overflow-x: auto; } }
 
 /* Numbered sections: one number each, in the display face, and a heading sized for a list. */
 ol:has(> .st-ord-item) { list-style: none; padding-left: 0; margin: 1.25rem 0 0; max-width: 46rem; }
