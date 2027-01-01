@@ -1,5 +1,6 @@
 ---
 sitetile-page: corals
+image: /share.png
 title: Every coral, rendered
 ---
 ## Every coral, rendered
@@ -291,4 +292,4 @@ Every step, with the real file and tool names. [The demo](/demo) rebuilds this s
 
 ## The one that is missing
 %% sitetile: prose %%
-One coral is left off this wall on purpose: `faq`, the Q&A accordion. On this theme its panels do not take the same card inset as everything above, so the questions on this site are set as a plain `grid` instead — you can see them on [Questions](/faq). The other omission is `embed`, which emits raw HTML verbatim; it is the escape hatch for layouts no coral can express, and using it costs you the portability that the rest of this page is about.
+One coral is left off this wall on purpose: `faq`, the Q&A accordion. On this theme its panels do not take the same card inset as everything above, so the questions on this site are set as a one-column `grid` instead, styled as a numbered list — you can see them on [Questions](/faq). The other omission is `embed`, which emits raw HTML verbatim; it is the escape hatch for layouts no coral can express, and using it costs you the portability that the rest of this page is about.
