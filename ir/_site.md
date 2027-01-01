@@ -5,7 +5,7 @@ brand: REEF with Ejecta
 site-logo: /wordmark.svg
 favicon: /icon-256.png
 lang: en
-color-scheme: light
+color-scheme: toggle
 theme-color-light: #f5fcfb
 theme-color-dark: #12212f
 icon-color: #ff7a5c
