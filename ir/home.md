@@ -5,7 +5,7 @@ title: REEF with Ejecta, from feelreef — how to leave with your whole site
 
 ## Your site is yours. Here is how you take it.
 %% sitetile: hero layout=split eyebrow="The exit manual" cta="Read the manual"→/leaving-reef marquee="home.md|_site.md|_theme.md|theme.css|assets/|_redirects" %%
-![Three files lifting off a coral reef: a markdown page, a theme stylesheet and an assets folder](/eject.svg)
+![Three files floating free: a markdown page, a theme stylesheet and an assets folder](/eject.svg)
 
 This is the exit manual for a feelreef site: what leaves with you, where it lives, what stays behind, and the real command that rebuilds your site on your own machine. The page you are reading was built from its own markdown by a renderer anyone can download — and this site's own repo is public, so you can clone it and build this page yourself.
 
