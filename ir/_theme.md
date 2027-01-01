@@ -90,7 +90,7 @@ surface-tide: #e4f5f3
   z-index: -1; opacity: 0.055; color: #ffffff; gap: 0.15em;
   font: 700 clamp(2.4rem, 6vw, 4.4rem) / 1.12 ui-monospace, SFMono-Regular, Menlo, "Roboto Mono", monospace;
 }
-.st-hero-marquee-track { display: flex; gap: 2.5rem; white-space: nowrap; width: max-content; }
+.st-hero-marquee-track { display: flex; gap: 2.5rem; white-space: nowrap; width: max-content; animation-duration: 120s; }
 .st-hero-marquee-row[data-dir="rev"] .st-hero-marquee-track { margin-left: -7rem; }
 
 /* One page frame: every section shares a left edge, and running text keeps a readable measure inside it. */
@@ -103,7 +103,7 @@ surface-tide: #e4f5f3
 .st-prose a, .st-cell a, .st-gal-cell a, .st-car-cell a, .st-person a, .st-tl-body a { color: #0d7883; }
 
 /* A short coral rule opens each written section. */
-.st-prose > h2::before {
+.st-prose > h2::before, .st-grid > h2:first-child::before, .st-gallery > h2:first-child::before, .st-carousel > h2:first-child::before, .st-timeline > h2:first-child::before, .st-people > h2:first-child::before, .st-form > h2:first-child::before {
   content: ""; display: block; width: 2.5rem; height: 4px; border-radius: 2px;
   background: #c6472a; margin-bottom: 1rem;
 }
@@ -173,6 +173,24 @@ section[data-surface="tide"] .st-cell h3::before { content: "\2713"; background:
 section[data-surface="shore"] .st-cell h3::before { content: "\2715"; background: #b23d22; }
 section[data-surface="tide"] .st-cell { border-top: 3px solid #14a3b3; }
 section[data-surface="shore"] .st-cell { border-top: 3px solid #c6472a; }
+
+/* A one-column grid is a reading list, not a wall of cards: numbered entries separated by a hairline. */
+.st-grid[data-cols="1"] .st-cells { counter-reset: entry; gap: 0; max-width: 46rem; }
+.st-grid[data-cols="1"] .st-cell {
+  counter-increment: entry; background: none; box-shadow: none; border: 0; border-radius: 0;
+  border-top: 1px solid var(--gd-border); padding: 2rem 0 2rem 4.5rem; position: relative;
+}
+.st-grid[data-cols="1"] .st-cell:last-child { border-bottom: 1px solid var(--gd-border); }
+.st-grid[data-cols="1"] .st-cell::before {
+  content: counter(entry, decimal-leading-zero); position: absolute; left: 0; top: 1.9rem;
+  font-family: var(--gd-brand-font); font-size: 1.9rem; line-height: 1; color: #c6472a;
+}
+.st-grid[data-cols="1"] .st-cell h3 { font-size: 1.35rem; line-height: 1.25; margin-bottom: 0.6rem; }
+.st-grid[data-cols="1"] .st-cell p { color: var(--gd-text); font-size: 1.0625rem; max-width: 62ch; }
+@media (max-width: 40rem) {
+  .st-grid[data-cols="1"] .st-cell { padding: 1.6rem 0 1.6rem 3rem; }
+  .st-grid[data-cols="1"] .st-cell::before { font-size: 1.4rem; top: 1.7rem; }
+}
 
 /* The closing call to action is a band in the logo's coral, so it does not melt into the dark footer. */
 .st-cta { background: #c6472a; color: #ffffff; padding-block: 4rem; }
