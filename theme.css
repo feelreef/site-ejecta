@@ -100,3 +100,13 @@ pre.st-code:has(code.language-markdown) { white-space: pre-wrap; overflow-wrap: 
 .st-cta { padding-block: 3.5rem; }
 @media (max-width: 40rem) { .st-hero > p { font-size: 1rem; } }
 .st-cta p a { color: #7fd6df; }
+
+/* The grouped collection keeps the same frame as every other section. */
+.st-collection-head-inner, .st-collection-belt-inner { max-width: calc(64rem - 2 * clamp(1rem, 4vw, 3rem)); }
+
+/* On a phone a carousel shows one card and a peek of the next, instead of three slivers. */
+@media (max-width: 40rem) { .st-carousel .st-car-cell { flex-basis: 82%; } }
+
+/* The roster is body copy, not fine print. */
+.st-person-body { font-size: 0.95rem; }
+.st-person-role { font-size: 0.8rem; }
