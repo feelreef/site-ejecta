@@ -1,5 +1,6 @@
 ---
 sitetile-page: leaving-reef
+image: /share.png
 title: How to leave feelreef with your whole site
 ---
 
