@@ -29,7 +29,7 @@ cell-cta: off
 header: translucent
 announce: New: everything a page draws from plain markdown
 announce-href: /markdown
-footer-cols: The manual: How to leave=/leaving-reef ; The eight steps=/leaving-reef#step-1 ; Questions=/faq ;; See it work: Demo=/demo ; Every coral=/corals ; Plain markdown=/markdown ;; The source: This site's repo=https://github.com/feelreef/site-ejecta ; Renderer (MIT)=https://github.com/CVERInc/tile ; feelreef.com=https://feelreef.com
+footer-cols: The manual: How to leave=/leaving-reef ; The eight steps=/leaving-reef#step-1 ; Questions=/faq ;; See it work: Demo=/demo ; Every coral=/corals ; Plain markdown=/markdown ;; The source: This site's repo=https://github.com/feelreef/site-ejecta ; Renderer (MIT)=https://github.com/CVERInc/tile ; 中文首頁=/zh-tw
 footer-tagline: The exit manual for a feelreef site.
 locales: en, zh-TW
 ---
