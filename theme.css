@@ -174,7 +174,10 @@ section[data-surface="shore"] .st-cell { border-top: 3px solid #c6472a; }
 .st-cta .st-cta-btn:hover { background: #ffffff; }
 
 /* Footer: the same deep ink as the hero, so the page opens and closes under water. */
-.rf-footer { background: #0f1e2b; color: #bcd2d7; border-top: 0; }
+.rf-footer { background: #0f1e2b; color: #bcd2d7; border-top: 0; padding-top: 3rem; text-align: center; }
+.rf-footer-nav { justify-content: center; gap: 0.6rem 1.75rem; max-width: 64rem; margin-inline: auto; }
+.rf-footer-meta { max-width: 64rem; margin: 1.5rem auto 0; padding-top: 1.25rem; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+.rf-footer .rf-copy { margin: 0; }
 .rf-footer a { color: #e6f1f3; }
 .rf-footer a:hover { color: #7fd6df; }
 .rf-footer .rf-copy, .rf-footer .rf-footer-meta { color: #8fb3bb; border-color: rgba(255, 255, 255, 0.12); }
