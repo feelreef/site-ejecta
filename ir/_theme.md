@@ -51,24 +51,59 @@ surface-tide: #e4f5f3
 ## Custom CSS (leaves born-valid — the structured vocabulary could not express this)
 
 ```css
-/* Headlines break into lines of similar length, so no single word is left alone on the last line. */
-.st-hero h1 { text-wrap: balance; max-width: 20ch; letter-spacing: -0.01em; }
+/* Stand-in faces sized to the web fonts, so text does not jump when the real fonts arrive. */
+@font-face { font-family: "Nunito Fallback"; src: local("Arial"); size-adjust: 101.4%; }
+@font-face { font-family: "Young Serif Fallback"; src: local("Georgia"); size-adjust: 110.8%; }
 
-/* Hero: a wash of the two brand colours (teal, and the coral of the logo) instead of a blank band. */
+/* Hero: a night dive. Deep ink, a teal glow from above and the logo's coral rising from below. */
 .st-hero {
+  position: relative; overflow: hidden; isolation: isolate;
   background:
-    radial-gradient(ellipse 55% 90% at 0% 0%, rgba(20, 163, 179, 0.24), transparent 70%),
-    radial-gradient(ellipse 45% 80% at 100% 0%, rgba(198, 71, 42, 0.16), transparent 70%),
-    linear-gradient(#ffffff, #f5fcfb);
-  border-bottom: 1px solid var(--gd-border);
+    radial-gradient(ellipse 60% 90% at 0% 0%, rgba(20, 163, 179, 0.36), transparent 70%),
+    radial-gradient(ellipse 50% 80% at 100% 100%, rgba(198, 71, 42, 0.32), transparent 70%),
+    #0f1e2b;
+  color: #dcebee;
 }
+.st-hero h1 {
+  color: #fdf6ee; text-wrap: balance; max-width: 20ch; letter-spacing: -0.01em;
+  font-size: clamp(2.3rem, 4.8vw, 3.7rem); line-height: 1.06;
+}
+.st-hero p { color: #bcd2d7; }
 .st-hero > p { max-width: 58ch; margin-inline: auto; font-size: 1.125rem; text-wrap: pretty; }
+.st-hero .st-hero-eyebrow { color: #ff9d7d; letter-spacing: 0.16em; margin-bottom: 1rem; }
+.st-hero a:not(.st-hero-cta) { color: #7fd6df; }
+.st-hero-cta { background: #fdf6ee; color: #0f1e2b; font-weight: 800; transition: transform 0.15s ease, background 0.15s ease; }
+.st-hero-cta:hover { background: #ffffff; transform: translateY(-2px); }
+
+/* The split hero fills the band and lines up with the page frame below it. */
+.st-hero[data-layout="split"] {
+  max-width: none;
+  padding-inline: max(clamp(1rem, 4vw, 3rem), calc((100% - 64rem) / 2 + 3rem));
+  padding-block: clamp(3rem, 8vw, 6rem);
+}
+.st-hero-text > h1 + p { margin-top: 1.25rem; font-size: 1.1rem; text-wrap: pretty; }
+.st-hero-text > .st-hero-cta { margin-top: 1.75rem; }
+.st-hero-art img { width: 100%; max-width: 30rem; height: auto; }
+
+/* Behind the hero, the file names of an exported site, as faint texture. */
+.st-hero-marquee {
+  z-index: -1; opacity: 0.055; color: #ffffff; gap: 0.15em;
+  font: 700 clamp(2.4rem, 6vw, 4.4rem) / 1.12 ui-monospace, SFMono-Regular, Menlo, "Roboto Mono", monospace;
+}
+.st-hero-marquee-track { display: flex; gap: 2.5rem; white-space: nowrap; width: max-content; }
+.st-hero-marquee-row[data-dir="rev"] .st-hero-marquee-track { margin-left: -7rem; }
 
 /* One page frame: every section shares a left edge, and running text keeps a readable measure inside it. */
 .rf-main section[class^="st-"]:not(.st-full-bleed) { max-width: 64rem; }
 .st-prose > :where(p, ul, ol, h2, h3, blockquote) { max-width: 72ch; }
 .st-prose > pre { max-width: 52rem; }
 .st-form { max-width: 40rem; }
+
+/* A short coral rule opens each written section. */
+.st-prose > h2::before {
+  content: ""; display: block; width: 2.5rem; height: 4px; border-radius: 2px;
+  background: #c6472a; margin-bottom: 1rem;
+}
 
 /* Header: the call to action is a button in the logo's coral, and the wordmark makes room for it on a phone. */
 .rf-header-cta {
@@ -80,6 +115,8 @@ surface-tide: #e4f5f3
   .rf-logo-img { height: 28px; width: auto; }
   .rf-header { gap: 0.75rem; }
   .rf-header-cta { margin-left: auto; padding: 0.35rem 0.8rem; font-size: 0.85rem; }
+  .st-hero > p { font-size: 1rem; }
+  .st-hero-art img { max-width: 21rem; }
 }
 
 /* Code: dark blocks give the page rhythm; inline code gets a quiet tint. */
@@ -87,6 +124,7 @@ pre.st-code {
   background: #12212f; color: #dcebee; border-color: #12212f; border-radius: 14px;
   font-family: ui-monospace, SFMono-Regular, Menlo, "Roboto Mono", monospace;
   font-size: 0.875rem; line-height: 1.65;
+  box-shadow: 0 18px 40px -24px rgba(15, 30, 43, 0.55);
 }
 pre.st-code code { font-size: inherit; line-height: inherit; }
 pre.st-code .st-com { opacity: 1; color: #8fb3bb; }
@@ -99,19 +137,51 @@ pre.st-code:has(code.language-markdown) { white-space: pre-wrap; overflow-wrap: 
   font-size: 0.88em; background: rgba(20, 163, 179, 0.11); padding: 0.1em 0.38em; border-radius: 6px;
 }
 
+/* Shell commands sit in a terminal window. */
+pre.st-code:has(code.language-sh) { position: relative; padding-top: 2.9rem; }
+pre.st-code:has(code.language-sh)::before {
+  content: ""; position: absolute; top: 1.05rem; left: 1.15rem;
+  width: 0.7rem; height: 0.7rem; border-radius: 50%;
+  background: #ff8a66; box-shadow: 1.15rem 0 #f3c969, 2.3rem 0 #5ccfb0;
+}
+
 /* Cards sit on white with a soft shadow, so they read as objects on the tinted page. */
 .st-cell, .st-gal-cell, .st-car-cell {
   background: #ffffff;
   box-shadow: 0 1px 2px rgba(26, 42, 58, 0.04), 0 10px 28px -16px rgba(26, 42, 58, 0.18);
 }
 
-/* The closing call to action is a dark band. */
-.st-cta { background: #12212f; color: #ffffff; }
+/* Two ledgers: what leaves with you on a teal band, what stays on a coral one, each card ticked or crossed. */
+.rf-main section[data-surface] { padding-block: 4rem; }
+section[data-surface] .st-grid-eyebrow {
+  display: inline-block; padding: 0.22rem 0.8rem; border-radius: 999px;
+  color: #ffffff; letter-spacing: 0.14em; margin-bottom: 0.9rem;
+}
+section[data-surface="tide"] .st-grid-eyebrow { background: #0c6b76; }
+section[data-surface="shore"] .st-grid-eyebrow { background: #b23d22; }
+section[data-surface] .st-cell h3::before {
+  display: inline-grid; place-items: center; width: 1.55em; height: 1.55em; border-radius: 50%;
+  margin-right: 0.55em; vertical-align: 0.12em; color: #ffffff;
+  font: 700 0.72em / 1 ui-sans-serif, system-ui, sans-serif;
+}
+section[data-surface="tide"] .st-cell h3::before { content: "\2713"; background: #0c6b76; }
+section[data-surface="shore"] .st-cell h3::before { content: "\2715"; background: #b23d22; }
+section[data-surface="tide"] .st-cell { border-top: 3px solid #14a3b3; }
+section[data-surface="shore"] .st-cell { border-top: 3px solid #c6472a; }
+
+/* The closing call to action is a band in the logo's coral, so it does not melt into the dark footer. */
+.st-cta { background: #c6472a; color: #ffffff; padding-block: 4rem; }
 .st-cta h2 { color: #ffffff; }
-.st-cta p { color: #c2d6da; margin-top: 1.25rem; }
-.st-cta { padding-block: 3.5rem; }
-@media (max-width: 40rem) { .st-hero > p { font-size: 1rem; } }
-.st-cta p a { color: #7fd6df; }
+.st-cta p { color: #ffffff; margin-top: 1.25rem; }
+.st-cta p a { color: #ffffff; }
+.st-cta .st-cta-btn, .st-cta .st-cta-btn-primary { background: #fdf6ee; color: #0f1e2b; font-weight: 800; }
+.st-cta .st-cta-btn:hover { background: #ffffff; }
+
+/* Footer: the same deep ink as the hero, so the page opens and closes under water. */
+.rf-footer { background: #0f1e2b; color: #bcd2d7; border-top: 0; }
+.rf-footer a { color: #e6f1f3; }
+.rf-footer a:hover { color: #7fd6df; }
+.rf-footer .rf-copy, .rf-footer .rf-footer-meta { color: #8fb3bb; border-color: rgba(255, 255, 255, 0.12); }
 
 /* The grouped collection keeps the same frame as every other section. */
 .st-collection-head-inner, .st-collection-belt-inner { max-width: calc(64rem - 2 * clamp(1rem, 4vw, 3rem)); }
