@@ -55,8 +55,8 @@ fonts: https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&fami
 /* Hero: a wash of the two brand colours (teal, and the coral of the logo) instead of a blank band. */
 .st-hero {
   background:
-    radial-gradient(60rem 28rem at 10% -10%, rgba(20, 163, 179, 0.22), transparent 60%),
-    radial-gradient(48rem 26rem at 92% 0%, rgba(198, 71, 42, 0.15), transparent 62%),
+    radial-gradient(ellipse 55% 90% at 0% 0%, rgba(20, 163, 179, 0.24), transparent 70%),
+    radial-gradient(ellipse 45% 80% at 100% 0%, rgba(198, 71, 42, 0.16), transparent 70%),
     linear-gradient(#ffffff, #f5fcfb);
   border-bottom: 1px solid var(--gd-border);
 }
@@ -105,6 +105,8 @@ pre.st-code:has(code.language-markdown) { white-space: pre-wrap; overflow-wrap: 
 /* The closing call to action is a dark band. */
 .st-cta { background: #12212f; color: #ffffff; }
 .st-cta h2 { color: #ffffff; }
-.st-cta p { color: #c2d6da; }
+.st-cta p { color: #c2d6da; margin-top: 1.25rem; }
+.st-cta { padding-block: 3.5rem; }
+@media (max-width: 40rem) { .st-hero > p { font-size: 1rem; } }
 .st-cta p a { color: #7fd6df; }
 ```
