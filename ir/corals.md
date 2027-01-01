@@ -3,7 +3,7 @@ sitetile-page: corals
 title: Every coral, rendered
 ---
 ## Every coral, rendered
-%% sitetile: hero eyebrow="Corals" %%
+%% sitetile: hero %%
 A page on this site is a stack of sections, and each section names the shape it wants — a coral. Here is every one of them, used once on real content, with the markdown that produced it printed directly underneath.
 
 ## hero, written out
@@ -12,7 +12,7 @@ You write this — you get the banner above.
 
 ```markdown
 ## Every coral, rendered
-%% sitetile: hero eyebrow="Corals" %%
+%% sitetile: hero %%
 A page on this site is a stack of sections, and each section names the shape it wants — a coral. Here is every one of them, used once on real content, with the markdown that produced it printed directly underneath.
 ```
 
@@ -186,8 +186,7 @@ The page's markdown is rewritten in full and validated before anything is stored
 %% sitetile: social %%
 Both halves of this page are on GitHub: the site it was written from, and the renderer that built it.
 
-- [This site's repo](https://github.com/feelreef/site-ejecta)
-- [The renderer](https://github.com/CVERInc/tile)
+[This site's repo](https://github.com/feelreef/site-ejecta) · [The renderer](https://github.com/CVERInc/tile)
 
 ## social, written out
 %% sitetile: prose %%
@@ -198,8 +197,7 @@ You write this:
 %% sitetile: social %%
 Both halves of this page are on GitHub: the site it was written from, and the renderer that built it.
 
-- [This site's repo](https://github.com/feelreef/site-ejecta)
-- [The renderer](https://github.com/CVERInc/tile)
+[This site's repo](https://github.com/feelreef/site-ejecta) · [The renderer](https://github.com/CVERInc/tile)
 ```
 
 `social` is the "find us elsewhere" band: a caption and a row of link buttons.
@@ -253,11 +251,11 @@ links: feelreef.com=https://feelreef.com
 
 ## A form, with nowhere to send it
 %% sitetile: form submit="Send" %%
-This is the markup only. A working form needs an `action` — a URL belonging to a service that receives the submission — and this site has none, because nothing here collects anything. Pressing the button reloads this page.
+This is the markup only. A working form needs an `action` — a URL belonging to a service that receives the submission — and this site has none, because nothing here collects anything. So the button is drawn switched off.
 
-- Your name
-- Your email
-- What you are trying to take with you
+### Your name
+### Your email {email}
+### What you are trying to take with you {textarea}
 
 ## form, written out
 %% sitetile: prose %%
@@ -266,14 +264,14 @@ You write this:
 ```markdown
 ## A form, with nowhere to send it
 %% sitetile: form submit="Send" %%
-This is the markup only. A working form needs an `action` — a URL belonging to a service that receives the submission — and this site has none, because nothing here collects anything. Pressing the button reloads this page.
+This is the markup only. A working form needs an `action` — a URL belonging to a service that receives the submission — and this site has none, because nothing here collects anything. So the button is drawn switched off.
 
-- Your name
-- Your email
-- What you are trying to take with you
+### Your name
+### Your email {email}
+### What you are trying to take with you {textarea}
 ```
 
-`form` sets a list of labels as fields and `submit=` names the button. It is also the clearest example of what step ⑥ of [the manual](/leaving-reef) means by "anything a server was doing stays behind": the shape travels, the destination does not.
+`form` turns each `###` line into a field — `{email}` and `{textarea}` pick the kind — and `submit=` names the button. With no `action=`, the button is drawn disabled rather than left to fail. It is also the clearest example of what step ⑥ of [the manual](/leaving-reef) means by "anything a server was doing stays behind": the shape travels, the destination does not.
 
 ## Read the manual
 %% sitetile: cta button="How to leave"→/leaving-reef %%
@@ -295,4 +293,4 @@ Every step, with the real file and tool names. [The demo](/demo) rebuilds this s
 %% sitetile: prose %%
 One coral is left off this wall on purpose: `faq`, the Q&A accordion. On this theme its panels do not take the same card inset as everything above, so the questions on this site are set as a plain `grid` instead — you can see them on [Questions](/faq). The other omission is `embed`, which emits raw HTML verbatim; it is the escape hatch for layouts no coral can express, and using it costs you the portability that the rest of this page is about.
 
-And three of the corals above arrive on this page **unpainted**. `gallery`, `tagcloud` and `collection` produce the right markup — it is in the HTML, and it round-trips — but neither the renderer's base stylesheet nor this site's compiled `theme.css` carries a single rule for `.st-gallery`, `.st-tag-flow` or `.st-collection-pills`, so they land as plain text where their neighbours land as cards and pills. Nothing failed to build; the page is simply ahead of the stylesheet. That is the ordinary gap between a renderer that adds an element and a theme that has not styled it yet, and a page claiming to show you every coral is the one place it would be dishonest to hide it. Painting them here would take an `embed` block of hand-written CSS — the one move this site spends its whole length telling you not to make.
+Two rough edges are left in on purpose, because a page claiming to show you every coral is the one place it would be dishonest to hide them. `carousel` with `cols=3` is tight inside a text-width column and tighter still on a phone, and `gallery` with three image-less cards wraps two-and-one. Neither is a build failure; both are simply what these corals do with this content today.
