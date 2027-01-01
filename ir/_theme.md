@@ -103,7 +103,7 @@ surface-tide: #e4f5f3
 .st-prose a, .st-cell a, .st-gal-cell a, .st-car-cell a, .st-person a, .st-tl-body a { color: #0d7883; }
 
 /* A short coral rule opens each written section. */
-.st-prose > h2::before, .st-grid > h2:first-child::before, .st-gallery > h2:first-child::before, .st-carousel > h2:first-child::before, .st-timeline > h2:first-child::before, .st-people > h2:first-child::before, .st-form > h2:first-child::before {
+.st-prose > h2::before, .st-grid > h2:first-child::before, .st-gallery > h2:first-child::before, .st-carousel > h2:first-child::before, .st-timeline > h2:first-child::before, .st-people > h2:first-child::before, .st-form > h2:first-child::before, .st-faq-head > h2::before, .st-links > h2:first-child::before {
   content: ""; display: block; width: 2.5rem; height: 4px; border-radius: 2px;
   background: #c6472a; margin-bottom: 1rem;
 }
@@ -217,6 +217,41 @@ section[data-surface="shore"] .st-cell { border-top: 3px solid #c6472a; }
 
 /* On a phone a carousel shows one card and a peek of the next, instead of three slivers. */
 @media (max-width: 40rem) { .st-carousel .st-car-cell { flex-basis: 82%; } }
+
+/* Callouts: a tinted panel per kind, with the title set as a label. */
+.st-quote[class*="st-callout-"] {
+  border-left-width: 4px; border-radius: 0 12px 12px 0; padding: 0.9rem 1.15rem;
+  color: var(--gd-text); background: #e4f5f3; border-left-color: #14a3b3;
+}
+.st-quote[class*="st-callout-"] > p:first-child { font-weight: 800; margin-bottom: 0.2rem; color: #0c6b76; }
+.st-quote[class*="st-callout-"] > p:last-child { margin-bottom: 0; }
+.st-quote.st-callout-tip { background: #e9f6ee; border-left-color: #2f9e6b; }
+.st-quote.st-callout-tip > p:first-child { color: #1f7a50; }
+.st-quote.st-callout-warning { background: #fdeee7; border-left-color: #c6472a; }
+.st-quote.st-callout-warning > p:first-child { color: #b23d22; }
+
+/* A conversation: the first speaker on white, the reply in the hero's ink. */
+.st-dialogue { max-width: 46rem; margin: 1.5rem 0; display: grid; gap: 0.9rem; }
+.st-turn-who { background: #c6472a; color: #ffffff; border: 0; font-weight: 800; }
+.st-turn[data-side="right"] .st-turn-who { background: #0d7883; }
+.st-bubble { box-shadow: 0 10px 28px -18px rgba(26, 42, 58, 0.25); }
+.st-turn[data-side="right"] .st-bubble { background: #0f1e2b; color: #fdf6ee; border-color: #0f1e2b; }
+
+/* Tables keep a readable width; the header row is tinted. */
+.st-prose > .st-table { max-width: 52rem; }
+.st-table th { background: #e4f5f3; text-align: left; font-weight: 800; }
+.st-task input { accent-color: #0d7883; }
+
+/* Numbered sections: one number each, in the display face, and a heading sized for a list. */
+ol:has(> .st-ord-item) { list-style: none; padding-left: 0; margin: 1.25rem 0 0; max-width: 46rem; }
+.st-ord-item { display: grid; grid-template-columns: 3.25rem 1fr; padding: 1.1rem 0; border-top: 1px solid var(--gd-border); }
+.st-ord-num { font-family: var(--gd-brand-font); font-size: 1.6rem; line-height: 1.2; color: #c6472a; }
+.st-ord-body :where(h2, h3) { font-size: 1.25rem; line-height: 1.3; margin: 0 0 0.3rem; }
+.st-ord-body p { margin: 0; }
+
+/* The image wall shows each picture whole, at its own height. */
+.st-grid .st-cell :where(figure, .st-img) { aspect-ratio: auto; height: auto; }
+.st-grid .st-cell .st-img { width: 100%; object-fit: contain; display: block; }
 
 /* The roster is body copy, not fine print. */
 .st-person-body { font-size: 0.95rem; }
