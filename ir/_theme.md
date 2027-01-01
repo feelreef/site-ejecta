@@ -45,3 +45,10 @@ cell-cta: off
 corner: round
 fonts: https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap
 ---
+
+## Custom CSS (leaves born-valid — the structured vocabulary could not express this)
+
+```css
+/* Headlines break into lines of similar length, so no single word is left alone on the last line. */
+.st-hero h1 { text-wrap: balance; }
+```

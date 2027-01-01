@@ -38,3 +38,7 @@ html[data-theme="dark"]:root {
   --gd-nav-panel-ink: #d9dce2;
   --gd-soft: #1a1d23;
 }
+
+/* tile:custom-css-start -- custom CSS, verbatim from the _theme.md body */
+/* Headlines break into lines of similar length, so no single word is left alone on the last line. */
+.st-hero h1 { text-wrap: balance; }
