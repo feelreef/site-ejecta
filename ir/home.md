@@ -4,7 +4,9 @@ title: REEF with Ejecta, from feelreef — how to leave with your whole site
 ---
 
 ## Your site is yours. Here is how you take it.
-%% sitetile: hero %%
+%% sitetile: hero layout=split eyebrow="The exit manual" cta="Read the manual"→/leaving-reef marquee="home.md|_site.md|_theme.md|theme.css|assets/|_redirects" %%
+![Three files lifting off a coral reef: a markdown page, a theme stylesheet and an assets folder](/eject.svg)
+
 This is the exit manual for a feelreef site: what leaves with you, where it lives, what stays behind, and the real command that rebuilds your site on your own machine. The page you are reading was built from its own markdown by a renderer anyone can download — and this site's own repo is public, so you can clone it and build this page yourself.
 
 ## What “eject” actually hands you
@@ -25,7 +27,7 @@ your-site/
 A page is markdown plus one line per section — `%% sitetile: grid cols=3 %%` — naming its layout. `home.md` becomes `/`, `about.md` becomes `/about`. Open any of it in a text editor and it reads as text; that is the entire content model. [Every coral](/corals) shows all twelve of those layout names rendered once each, with the markdown that produced them.
 
 ## Travels with you
-%% sitetile: grid cols=3 %%
+%% sitetile: grid cols=3 eyebrow="Yours" surface=tide %%
 ### Every page, verbatim
 Read back with `get_pages`, up to a hundred files in one call, and what comes back is the markdown itself — no conversion step that reinterprets anything on the way out.
 ### Your look
@@ -34,7 +36,7 @@ Read back with `get_pages`, up to a hundred files in one call, and what comes ba
 Uploaded media lives in `assets/` and is served from your site's root. Retire a page and its forwarding rule is appended to `assets/_redirects` — a plain text file that travels with the folder and that other static hosts read as-is.
 
 ## Stays behind
-%% sitetile: grid cols=3 %%
+%% sitetile: grid cols=3 eyebrow="Ours" surface=shore %%
 ### The hosting
 Preview builds, publishing, the Cloudflare Pages projects underneath: ours. Leaving means building the site yourself — one command, below — and putting the output on a host you choose.
 ### The git remote, usually
