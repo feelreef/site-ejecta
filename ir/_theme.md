@@ -117,6 +117,8 @@ surface-tide: #e4f5f3
   .rf-header-cta { margin-left: auto; padding: 0.35rem 0.8rem; font-size: 0.85rem; }
   .st-hero > p { font-size: 1rem; }
   .st-hero-art img { max-width: 21rem; }
+  .st-hero-marquee { opacity: 0.03; }
+  .st-cta { border-radius: 0; }
 }
 
 /* Code: dark blocks give the page rhythm; inline code gets a quiet tint. */
