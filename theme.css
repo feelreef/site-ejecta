@@ -233,7 +233,8 @@ section[data-surface="shore"] .st-cell { border-top: 3px solid #c6472a; }
 .st-table th { background: #e4f5f3; text-align: left; font-weight: 800; }
 .st-task input { accent-color: #0d7883; }
 /* File names in a table never break mid-word; on a phone the table scrolls sideways instead. */
-.st-table .st-code { white-space: nowrap; }
+.st-table:not([data-headless]) .st-code { white-space: nowrap; }
+.st-table[data-headless] .st-code { overflow-wrap: anywhere; }
 @media (max-width: 40rem) { .st-prose > table.st-table { display: block; overflow-x: auto; } }
 
 /* Numbered sections: one number each, in the display face, and a heading sized for a list. */
