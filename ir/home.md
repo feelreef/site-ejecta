@@ -1,6 +1,7 @@
 ---
 sitetile-page: home
 image: /share.png
+description: The exit manual for a feelreef site: what leaves with you, what stays behind, and the command that rebuilds your site on your own machine.
 title: REEF with Ejecta, from feelreef — how to leave with your whole site
 ---
 
@@ -25,7 +26,7 @@ your-site/
 └─ assets/            images, and _redirects
 ```
 
-A page is markdown plus one line per section — `%% sitetile: grid cols=3 %%` — naming its layout. `home.md` becomes `/`, `about.md` becomes `/about`. Open any of it in a text editor and it reads as text; that is the entire content model. [Every coral](/corals) shows all twelve of those layout names rendered once each, with the markdown that produced them.
+A page is markdown plus one line per section — `%% sitetile: grid cols=3 %%` — naming its layout. `home.md` becomes `/`, `about.md` becomes `/about`. Open any of it in a text editor and it reads as text; that is the entire content model. [Every coral](/corals) shows all fourteen of those layout names rendered once each, with the markdown that produced them.
 
 ## Travels with you
 %% sitetile: grid cols=3 eyebrow="Yours" surface=tide %%
