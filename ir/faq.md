@@ -1,5 +1,6 @@
 ---
 sitetile-page: faq
+image: /share.png
 title: Questions about leaving
 ---
 
