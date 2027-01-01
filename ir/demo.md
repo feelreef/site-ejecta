@@ -6,8 +6,10 @@ title: Demo — this page is its own proof
 ---
 
 ## This page is its own proof
-%% sitetile: hero %%
-Portability is easy to claim and cheap to test. This site is five markdown files and two config files, built into static HTML by a renderer anyone can download, read and run. Here is the claim — and here is how you check it without taking our word for any of it.
+%% sitetile: hero enter %%
+Portability is easy to claim and cheap to test. This site is a folder of markdown files, built into static HTML by a renderer anyone can download, read and run. Here is the claim — and here is how you check it without taking our word for any of it.
+
+[Rebuild it yourself](#rebuild) · [Read the manual](/leaving-reef)
 
 ## What built this page
 %% sitetile: prose %%
@@ -40,7 +42,7 @@ A `##` heading opens a section, the `%%` line names its layout, and everything u
 - **Clone the site.** [github.com/feelreef/site-ejecta](https://github.com/feelreef/site-ejecta) is the folder these pages are built from, public and complete: `ir/`, `theme.css`, `assets/`.
 - **Run it.** The commands below rebuild *this* site on your machine, offline, with no account anywhere.
 
-## Rebuild this site yourself
+## Rebuild this site yourself {#rebuild}
 %% sitetile: prose %%
 Not a page *like* this one — this one, from the same seven files feelreef builds from:
 
