@@ -81,11 +81,19 @@ surface-tide@dark: #0f2c35
 
 /* Two actions in a hero: the first in cream, the second an outline of it. */
 .st-hero .st-hero-btn { font-weight: 800; transition: transform 0.15s ease, background 0.15s ease; }
-.st-hero .st-hero-btn-primary { background: #fdf6ee; color: #0f1e2b; border-color: #fdf6ee; }
-.st-hero .st-hero-btn-secondary { background: transparent; color: #fdf6ee; border: 1.5px solid rgba(253, 246, 238, 0.55); }
+.st-hero a.st-hero-btn.st-hero-btn-primary { background: #fdf6ee; color: #0f1e2b; border-color: #fdf6ee; }
+.st-hero a.st-hero-btn.st-hero-btn-secondary { background: transparent; color: #fdf6ee; border: 1.5px solid rgba(253, 246, 238, 0.55); }
 .st-hero .st-hero-btn:hover { transform: translateY(-2px); }
 .st-hero .st-hero-btn-primary:hover { background: #ffffff; }
 .st-hero .st-hero-btn-secondary:hover { border-color: #fdf6ee; }
+
+/* A layered hero is a band, not a full screen: the words sit in the middle and the layers drift behind them. */
+.st-hero.st-hero-layered { min-height: clamp(22rem, 56vh, 30rem); height: auto; padding: 0; background: #0f1e2b; }
+.st-hero-layered .st-hero-overlay {
+  position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; text-align: center;
+  padding: 2rem clamp(1rem, 4vw, 3rem); background: none;
+}
+.st-hero-layered .st-hero-overlay > p { max-width: 52ch; margin-top: 1rem; }
 
 /* Chinese headlines break at punctuation, never inside a phrase, and are sized so a phrase fits a line. */
 :lang(zh-Hant) .st-hero h1 { word-break: keep-all; overflow-wrap: anywhere; max-width: none; font-size: clamp(1.9rem, 3.3vw, 2.7rem); line-height: 1.25; letter-spacing: 0; }
