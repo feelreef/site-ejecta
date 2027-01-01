@@ -94,6 +94,8 @@ surface-tide@dark: #0f2c35
   padding: 2rem clamp(1rem, 4vw, 3rem); background: none;
 }
 .st-hero-layered .st-hero-overlay > p { max-width: 52ch; margin-top: 1rem; }
+/* On a phone the drifting files would sit on top of the words, so only the water stays. */
+@media (max-width: 48rem) { .st-hero-layered .st-hero-layer[data-depth="1"] { display: none; } }
 
 /* Chinese headlines break at punctuation, never inside a phrase, and are sized so a phrase fits a line. */
 :lang(zh-Hant) .st-hero h1 { word-break: keep-all; overflow-wrap: anywhere; max-width: none; font-size: clamp(1.9rem, 3.3vw, 2.7rem); line-height: 1.25; letter-spacing: 0; }
