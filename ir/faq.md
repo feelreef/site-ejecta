@@ -6,7 +6,7 @@ title: Questions about leaving
 ---
 
 ## The awkward questions, answered before you need them
-%% sitetile: hero %%
+%% sitetile: hero layers="/layers/depth.svg|/layers/drift.svg" parallax %%
 Only about leaving and portability — this site sells nothing. Where an answer is uncomfortable, the uncomfortable answer is the one printed.
 
 ## Leaving, in nine questions
