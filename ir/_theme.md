@@ -79,6 +79,18 @@ surface-tide@dark: #0f2c35
 .st-hero-cta { background: #fdf6ee; color: #0f1e2b; font-weight: 800; transition: transform 0.15s ease, background 0.15s ease; }
 .st-hero-cta:hover { background: #ffffff; transform: translateY(-2px); }
 
+/* Two actions in a hero: the first in cream, the second an outline of it. */
+.st-hero .st-hero-btn { font-weight: 800; transition: transform 0.15s ease, background 0.15s ease; }
+.st-hero .st-hero-btn-primary { background: #fdf6ee; color: #0f1e2b; border-color: #fdf6ee; }
+.st-hero .st-hero-btn-secondary { background: transparent; color: #fdf6ee; border: 1.5px solid rgba(253, 246, 238, 0.55); }
+.st-hero .st-hero-btn:hover { transform: translateY(-2px); }
+.st-hero .st-hero-btn-primary:hover { background: #ffffff; }
+.st-hero .st-hero-btn-secondary:hover { border-color: #fdf6ee; }
+
+/* Chinese headlines break at punctuation, never inside a phrase, and are sized so a phrase fits a line. */
+:lang(zh-Hant) .st-hero h1 { word-break: keep-all; overflow-wrap: anywhere; max-width: none; font-size: clamp(1.9rem, 3.3vw, 2.7rem); line-height: 1.25; letter-spacing: 0; }
+:lang(zh-Hant) :is(h1, h2, h3) { font-weight: 700; }
+
 /* The split hero fills the band and lines up with the page frame below it. */
 .st-hero[data-layout="split"] {
   max-width: none;
