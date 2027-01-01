@@ -4,7 +4,7 @@ title: How to leave feelreef with your whole site
 ---
 
 ## How to leave, step by step
-%% sitetile: hero eyebrow="The manual" %%
+%% sitetile: hero %%
 No permission, no exit interview, no ticket to file. What it does take is about twenty minutes, a text editor, and — for the last step — Node on your machine. Read it before you need it, not on the day.
 
 ## Before you start
@@ -47,8 +47,8 @@ Save each `markdown` to a file of the same name. That is the export: there is no
 ```css
 /* Compiled from ir/_theme.md — do not hand-edit. Theme: ejecta. */
 html:root {
-  --gd-bg: #f1f2f4;
-  --gd-accent: #c6472a;
+  --gd-bg: #f5fcfb;
+  --gd-accent: #14a3b3;
 }
 html[data-theme="dark"]:root {
   --gd-bg: #14161b;
@@ -86,13 +86,15 @@ git clone https://github.com/CVERInc/tile
 SITE=$PWD/site-ejecta
 
 cd tile/packages/sitetile/astro
-rm -rf content/* blog/*                  # the renderer's own demo pages and posts
+rm -rf content/* blog/*     # its own demo pages and posts
 
-cp "$SITE"/ir/*.md     content/          # your pages, plus _site.md and _theme.md
+# your pages, plus _site.md and _theme.md
+cp "$SITE"/ir/*.md     content/
 cp "$SITE"/theme.css   src/themes/ejecta.css
-cp -R "$SITE"/assets/. public/           # everything served from the site root
+# everything served from the site root
+cp -R "$SITE"/assets/. public/
 
-npm install                              # Node 22.12 or newer
+npm install                 # Node 22.12 or newer
 SITE_URL=https://ejecta.feelreef.com npm run build
 ```
 
