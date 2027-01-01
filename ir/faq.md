@@ -8,7 +8,7 @@ title: Questions about leaving
 Only about leaving and portability — this site sells nothing. Where an answer is uncomfortable, the uncomfortable answer is the one printed.
 
 ## Leaving, in nine questions
-%% sitetile: grid cols=2 %%
+%% sitetile: grid cols=1 %%
 ### What if feelreef disappears tomorrow?
 Your pages are markdown files, and the renderer that builds them is MIT-licensed and public. A copy of your files plus `git clone` and `npm run build` is a working site with us gone — you can run exactly that today against [this site's repo](https://github.com/feelreef/site-ejecta). The catch is the copy: your own repo lives in our GitHub organisation, so take the files out *before* you need them. [The manual](/leaving-reef) is four tool calls long.
 ### Do my URLs survive?
