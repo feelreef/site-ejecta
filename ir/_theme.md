@@ -21,20 +21,20 @@ gd-brand-font: "Young Serif", "Young Serif Fallback", "Noto Serif TC", Georgia, 
 gd-soft: #e8f6f5
 gd-line: 1.6
 gd-heading-weight: 400
-gd-bg@dark: #14161b
-gd-surface@dark: #1d2027
-gd-text@dark: #d9dce2
-gd-muted@dark: #949aa6
-gd-accent@dark: #ff6b35
-gd-accent-ink@dark: #1a0d06
-gd-border@dark: #2c3037
-gd-accent-deep@dark: #ff8a5c
-gd-head@dark: #f2f4f7
-gd-hair@dark: #23262d
-gd-fg@dark: #f2f4f7
-gd-nav-panel@dark: #1d2027
-gd-nav-panel-ink@dark: #d9dce2
-gd-soft@dark: #1a1d23
+gd-bg@dark: #0c1822
+gd-surface@dark: #14242f
+gd-text@dark: #dcebee
+gd-muted@dark: #94b5bc
+gd-accent@dark: #3cc3d0
+gd-accent-ink@dark: #06222a
+gd-border@dark: #223746
+gd-accent-deep@dark: #7fd6df
+gd-head@dark: #fdf6ee
+gd-hair@dark: #182a37
+gd-fg@dark: #fdf6ee
+gd-nav-panel@dark: #14242f
+gd-nav-panel-ink@dark: #dcebee
+gd-soft@dark: #142633
 header: translucent
 header-width: full-bleed
 header-sticky: true
@@ -44,8 +44,12 @@ card: flat
 cell-cta: off
 corner: round
 fonts: https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Young+Serif&display=swap
+announce: New: everything a page draws from plain markdown
+announce-href: /markdown
 surface-shore: #fdeee7
+surface-shore@dark: #33201b
 surface-tide: #e4f5f3
+surface-tide@dark: #0f2c35
 ---
 
 ## Custom CSS (leaves born-valid — the structured vocabulary could not express this)

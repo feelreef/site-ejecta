@@ -23,23 +23,25 @@ html:root {
   --gd-heading-weight: 400;
 }
 html[data-theme="dark"]:root {
-  --gd-bg: #14161b;
-  --gd-surface: #1d2027;
-  --gd-text: #d9dce2;
-  --gd-muted: #949aa6;
-  --gd-accent: #ff6b35;
-  --gd-accent-ink: #1a0d06;
-  --gd-border: #2c3037;
-  --gd-accent-deep: #ff8a5c;
-  --gd-head: #f2f4f7;
-  --gd-hair: #23262d;
-  --gd-fg: #f2f4f7;
-  --gd-nav-panel: #1d2027;
-  --gd-nav-panel-ink: #d9dce2;
-  --gd-soft: #1a1d23;
+  --gd-bg: #0c1822;
+  --gd-surface: #14242f;
+  --gd-text: #dcebee;
+  --gd-muted: #94b5bc;
+  --gd-accent: #3cc3d0;
+  --gd-accent-ink: #06222a;
+  --gd-border: #223746;
+  --gd-accent-deep: #7fd6df;
+  --gd-head: #fdf6ee;
+  --gd-hair: #182a37;
+  --gd-fg: #fdf6ee;
+  --gd-nav-panel: #14242f;
+  --gd-nav-panel-ink: #dcebee;
+  --gd-soft: #142633;
 }
 [data-surface="shore"] { --gd-band: #fdeee7; }
+html[data-theme="dark"] [data-surface="shore"] { --gd-band: #33201b; }
 [data-surface="tide"] { --gd-band: #e4f5f3; }
+html[data-theme="dark"] [data-surface="tide"] { --gd-band: #0f2c35; }
 
 /* tile:custom-css-start -- custom CSS, verbatim from the _theme.md body */
 /* Stand-in faces sized to the web fonts, so text does not jump when the real fonts arrive. */

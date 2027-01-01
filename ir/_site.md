@@ -27,4 +27,6 @@ header-sticky: true
 card: flat
 cell-cta: off
 header: translucent
+announce: New: everything a page draws from plain markdown
+announce-href: /markdown
 ---
