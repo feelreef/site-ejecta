@@ -4,7 +4,7 @@ title: Questions about leaving
 ---
 
 ## The awkward questions, answered before you need them
-%% sitetile: hero eyebrow="Questions" %%
+%% sitetile: hero %%
 Only about leaving and portability — this site sells nothing. Where an answer is uncomfortable, the uncomfortable answer is the one printed.
 
 ## Leaving, in nine questions
