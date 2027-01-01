@@ -1,5 +1,6 @@
 ---
 sitetile-page: home
+image: /share.png
 title: REEF with Ejecta, from feelreef — how to leave with your whole site
 ---
 
