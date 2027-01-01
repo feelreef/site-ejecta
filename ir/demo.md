@@ -4,7 +4,7 @@ title: Demo — this page is its own proof
 ---
 
 ## This page is its own proof
-%% sitetile: hero eyebrow="Demo" %%
+%% sitetile: hero %%
 Portability is easy to claim and cheap to test. This site is five markdown files and two config files, built into static HTML by a renderer anyone can download, read and run. Here is the claim — and here is how you check it without taking our word for any of it.
 
 ## What built this page
@@ -48,13 +48,15 @@ git clone https://github.com/CVERInc/tile
 SITE=$PWD/site-ejecta
 
 cd tile/packages/sitetile/astro
-rm -rf content/* blog/*                  # the renderer's own demo pages
+rm -rf content/* blog/*     # its own demo pages
 
+# your pages, plus _site.md and _theme.md
 cp "$SITE"/ir/*.md     content/
 cp "$SITE"/theme.css   src/themes/ejecta.css
+# everything served from the site root
 cp -R "$SITE"/assets/. public/
 
-npm install                              # Node 22.12 or newer
+npm install                 # Node 22.12 or newer
 SITE_URL=https://ejecta.feelreef.com npm run build
 ```
 
