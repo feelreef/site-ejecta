@@ -7,7 +7,7 @@ html:root {
   --gd-accent: #14a3b3;
   --gd-accent-ink: #ffffff;
   --gd-border: #d7ece9;
-  --gd-font: Nunito, ui-sans-serif, system-ui, -apple-system, "PingFang TC", "Noto Sans TC", sans-serif;
+  --gd-font: Nunito, "Nunito Fallback", ui-sans-serif, system-ui, -apple-system, "PingFang TC", "Noto Sans TC", sans-serif;
   --gd-radius: 20px;
   --gd-gap: clamp(1.5rem, 4vw, 3.25rem);
   --gd-btn-radius: 999px;
@@ -17,10 +17,10 @@ html:root {
   --gd-fg: #12151b;
   --gd-nav-panel: #eef9f8;
   --gd-nav-panel-ink: #1a2a3a;
-  --gd-brand-font: "Young Serif", "Noto Serif TC", Georgia, serif;
+  --gd-brand-font: "Young Serif", "Young Serif Fallback", "Noto Serif TC", Georgia, serif;
   --gd-soft: #e8f6f5;
   --gd-line: 1.6;
-  --gd-heading-weight: 600;
+  --gd-heading-weight: 400;
 }
 html[data-theme="dark"]:root {
   --gd-bg: #14161b;
@@ -38,6 +38,8 @@ html[data-theme="dark"]:root {
   --gd-nav-panel-ink: #d9dce2;
   --gd-soft: #1a1d23;
 }
+[data-surface="shore"] { --gd-band: #fdeee7; }
+[data-surface="tide"] { --gd-band: #e4f5f3; }
 
 /* tile:custom-css-start -- custom CSS, verbatim from the _theme.md body */
 /* Headlines break into lines of similar length, so no single word is left alone on the last line. */
