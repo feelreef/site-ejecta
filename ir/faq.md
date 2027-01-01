@@ -1,6 +1,7 @@
 ---
 sitetile-page: faq
 image: /share.png
+description: Nine questions about leaving feelreef with your site, answered plainly, including the answers that are uncomfortable.
 title: Questions about leaving
 ---
 
