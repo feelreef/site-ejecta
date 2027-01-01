@@ -1,5 +1,6 @@
 ---
 sitetile-page: demo
+image: /share.png
 title: Demo — this page is its own proof
 ---
 
