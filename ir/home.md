@@ -4,7 +4,7 @@ title: REEF with Ejecta, from feelreef — how to leave with your whole site
 ---
 
 ## Your site is yours. Here is how you take it.
-%% sitetile: hero eyebrow="Ejecta" %%
+%% sitetile: hero %%
 This is the exit manual for a feelreef site: what leaves with you, where it lives, what stays behind, and the real command that rebuilds your site on your own machine. The page you are reading was built from its own markdown by a renderer anyone can download — and this site's own repo is public, so you can clone it and build this page yourself.
 
 ## What “eject” actually hands you
@@ -52,13 +52,15 @@ git clone https://github.com/CVERInc/tile
 SITE=$PWD/site-ejecta
 
 cd tile/packages/sitetile/astro
-rm -rf content/* blog/*                  # the renderer's own demo pages
+rm -rf content/* blog/*     # its own demo pages
 
-cp "$SITE"/ir/*.md     content/          # five pages + _site.md + _theme.md
+# your pages, plus _site.md and _theme.md
+cp "$SITE"/ir/*.md     content/
 cp "$SITE"/theme.css   src/themes/ejecta.css
-cp -R "$SITE"/assets/. public/           # wordmark, icon, robots.txt, _redirects
+# everything served from the site root
+cp -R "$SITE"/assets/. public/
 
-npm install                              # Node 22.12 or newer
+npm install                 # Node 22.12 or newer
 SITE_URL=https://ejecta.feelreef.com npm run build
 ```
 
