@@ -6,10 +6,12 @@ title: REEF with Ejecta, from feelreef — how to leave with your whole site
 ---
 
 ## Your site is yours. Here is how you take it.
-%% sitetile: hero layout=split eyebrow="The exit manual" cta="Read the manual"→/leaving-reef marquee="home.md|_site.md|_theme.md|theme.css|assets/|_redirects" %%
+%% sitetile: hero layout=split eyebrow="The exit manual" marquee="home.md|_site.md|_theme.md|theme.css|assets/|_redirects" %%
 ![Three files floating free: a markdown page, a theme stylesheet and an assets folder](/eject.svg)
 
 This is the exit manual for a feelreef site: what leaves with you, where it lives, what stays behind, and the real command that rebuilds your site on your own machine. The page you are reading was built from its own markdown by a renderer anyone can download — and this site's own repo is public, so you can clone it and build this page yourself.
+
+[Read the manual](/leaving-reef) [Watch it rebuild](/demo)
 
 ## What “eject” actually hands you
 %% sitetile: prose %%
@@ -59,7 +61,7 @@ cd tile/packages/sitetile/astro
 rm -rf content/* blog/*     # its own demo pages
 
 # your pages, plus _site.md and _theme.md
-cp "$SITE"/ir/*.md     content/
+cp -R "$SITE"/ir/.    content/
 cp "$SITE"/theme.css   src/themes/ejecta.css
 # everything served from the site root
 cp -R "$SITE"/assets/. public/
@@ -68,7 +70,7 @@ npm install                 # Node 22.12 or newer
 SITE_URL=https://ejecta.feelreef.com npm run build
 ```
 
-`dist/` is this site: seven pages of static HTML and CSS you can drop on any host. Point the same three copy lines at your own `ir/`, `theme.css` and `assets/` and it builds your site instead. [The manual](/leaving-reef) walks every step, starting with how to get your own files out in the first place.
+`dist/` is this site: static HTML and CSS you can drop on any host. Point the same three copy lines at your own `ir/`, `theme.css` and `assets/` and it builds your site instead. [The manual](/leaving-reef) walks every step, starting with how to get your own files out in the first place.
 
 ## Moving in is the other direction
 %% sitetile: prose %%
