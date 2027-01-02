@@ -16,7 +16,7 @@ nav: |
   - How to leave /leaving-reef
   - See it work /demo
     - Demo /demo
-    - Every CORAL /corals
+    - Every coral /corals
     - Plain markdown /markdown
   - Questions /faq
 header-cta: Clone this site=https://github.com/feelreef/site-ejecta
