@@ -33,7 +33,7 @@ August 2026 the file that parses these pages,
 `site-core.js`, was byte-identical to the public copy.
 ```
 
-A `##` heading opens a section, the `%%` line names its layout, and everything under it is ordinary markdown. That is the whole grammar. There is no second, hidden format underneath, and nothing on this page came out of a database. [Every coral](/corals) does this for all fourteen layouts at once.
+A `##` heading opens a section, the `%%` line names its layout, and everything under it is ordinary markdown. That is the whole grammar. There is no second, hidden format underneath, and nothing on this page came out of a database. [Every CORAL](/corals) does this for all fourteen layouts at once.
 
 ## What you can check yourself
 %% sitetile: prose %%
