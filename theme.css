@@ -309,8 +309,6 @@ html { scroll-padding-top: 5.5rem; }
 }
 .rf-foot-tagline { margin: 0 0 0.75rem; max-width: 18ch; text-wrap: balance; color: #fdf6ee; font-family: var(--gd-brand-font); font-size: 1.5rem; line-height: 1.2; }
 .rf-foot-copy { margin: 0; color: #8fb3bb; font-size: 0.85rem; }
-/* This site is English only, so the language link has nowhere to go. */
-.rf-foot-lang { display: none; }
 .rf-foot-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.5rem; }
 .rf-foot-col { display: flex; flex-direction: column; align-items: flex-start; gap: 0.55rem; }
 .rf-foot-col h4 { margin: 0 0 0.35rem; color: #ff9d7d; font: 800 0.72rem / 1.2 var(--gd-font); letter-spacing: 0.14em; text-transform: uppercase; }
