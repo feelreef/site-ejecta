@@ -1,24 +1,24 @@
 ---
 sitetile-page: corals
 image: /share.png
-title: Every coral, rendered
+title: Every CORAL, rendered
 description: All fourteen feelreef section types, each used once on real content, with the markdown that produced it printed directly underneath.
 ---
-## Every coral, rendered
+## Every CORAL, rendered
 %% sitetile: hero %%
-A page on this site is a stack of sections, and each section names the shape it wants — a coral. Here is every one of them, used once on real content, with the markdown that produced it printed directly underneath.
+A page on this site is a stack of sections, and each section names the shape it wants — a CORAL. Here is every one of the layout kind, used once on real content, with the markdown that produced it printed directly underneath.
 
 ## hero, written out
 %% sitetile: prose %%
 You write this — you get the banner above.
 
 ```markdown
-## Every coral, rendered
+## Every CORAL, rendered
 %% sitetile: hero %%
-A page on this site is a stack of sections, and each section names the shape it wants — a coral. Here is every one of them, used once on real content, with the markdown that produced it printed directly underneath.
+A page on this site is a stack of sections, and each section names the shape it wants — a CORAL. Here is every one of the layout kind, used once on real content, with the markdown that produced it printed directly underneath.
 ```
 
-`hero` is the banner at the top of a page. Every section is the same three parts: a `##` heading, one `%%` line naming the coral, then ordinary markdown underneath.
+`hero` is the banner at the top of a page. Every section is the same three parts: a `##` heading, one `%%` line naming the CORAL, then ordinary markdown underneath.
 
 ## Prose is the plain one
 %% sitetile: prose %%
@@ -274,7 +274,7 @@ Both halves of this page are on GitHub: the site it was written from, and the re
 - [Home](/)
 - [How to leave](/leaving-reef)
 - [Demo](/demo)
-- [Corals](/corals)
+- [CORALs](/corals)
 - [Questions](/faq)
 
 ## tagcloud, written out
@@ -287,7 +287,7 @@ You write this:
 - [Home](/)
 - [How to leave](/leaving-reef)
 - [Demo](/demo)
-- [Corals](/corals)
+- [CORALs](/corals)
 - [Questions](/faq)
 ```
 
@@ -406,4 +406,8 @@ Every step, with the real file and tool names. [The demo](/demo) rebuilds this s
 
 ## The one that is missing
 %% sitetile: prose %%
-One coral is left off this wall on purpose: `embed`, which emits raw HTML verbatim. It is the escape hatch for layouts no coral can express, and using it costs you the portability that the rest of this page is about. What ordinary markdown draws inside a section, with no coral named at all, has [a page of its own](/markdown).
+One CORAL is left off this wall on purpose: `embed`, which emits raw HTML verbatim. It is the escape hatch for layouts no CORAL can express, and using it costs you the portability that the rest of this page is about.
+
+There is a second kind this page does not show. feelreef also publishes CORALs that keep themselves up to date — a countdown, a calendar's next events, a corner button — and each goes on a page as a few lines of HTML that load a script from feelreef.com, so they come in through that same escape hatch. They are listed in [feelreef's own CORAL catalogue](https://feelreef.com/corals), which is generated from the engine and stays current; this page does not copy it.
+
+What ordinary markdown draws inside a section, with no CORAL named at all, has [a page of its own](/markdown).
