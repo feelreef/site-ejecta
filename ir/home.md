@@ -28,7 +28,7 @@ your-site/
 └─ assets/            images, and _redirects
 ```
 
-A page is markdown plus one line per section — `%% sitetile: grid cols=3 %%` — naming its layout. `home.md` becomes `/`, `about.md` becomes `/about`. Open any of it in a text editor and it reads as text; that is the entire content model. [Every coral](/corals) shows all fourteen of those layout names rendered once each, with the markdown that produced them.
+A page is markdown plus one line per section — `%% sitetile: grid cols=3 %%` — naming its layout. `home.md` becomes `/`, `about.md` becomes `/about`. Open any of it in a text editor and it reads as text; that is the entire content model. [Every CORAL](/corals) shows all fourteen of those layout names rendered once each, with the markdown that produced them.
 
 ## Travels with you
 %% sitetile: grid cols=3 eyebrow="Yours" surface=tide %%
@@ -78,4 +78,4 @@ If you came looking for the way *in* — bringing an existing Wix, WordPress or 
 
 ## Read the manual
 %% sitetile: cta button="How to leave"→/leaving-reef %%
-Step by step, with the real file and tool names. [The demo](/demo) checks the claim on this site itself, and [every coral](/corals) shows what the format can draw.
+Step by step, with the real file and tool names. [The demo](/demo) checks the claim on this site itself, and [every CORAL](/corals) shows what the format can draw.
