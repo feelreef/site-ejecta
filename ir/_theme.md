@@ -335,14 +335,42 @@ html { scroll-padding-top: 5.5rem; }
 .rf-announce { background: #0f1e2b; color: #dcebee; text-align: center; font-size: 0.875rem; padding: 0.45rem 1rem; }
 .rf-announce a { color: #ffb9a0; font-weight: 700; text-underline-offset: 0.2em; }
 
-/* The light/dark switch: a round button holding a crescent by day and a ringed disc by night. */
+/* The light/dark switch: a small sky. A sun over pale water by day; it slides across and becomes a moon among stars by night. */
 .rf-theme-toggle {
-  width: 2.25rem; height: 2.25rem; padding: 0; flex: none; display: inline-grid; place-items: center;
-  border: 1px solid var(--gd-border); border-radius: 50%; background: transparent; color: var(--gd-muted); cursor: pointer;
+  position: relative; overflow: hidden; flex: none; width: 3.5rem; height: 1.75rem; padding: 0;
+  border: 0; border-radius: 999px; cursor: pointer;
+  background: linear-gradient(100deg, #f6d9a4, #a9e0e4 70%);
+  box-shadow: inset 0 1px 3px rgba(15, 30, 43, 0.28);
+  transition: background-color 0.5s ease, box-shadow 0.5s ease;
 }
-.rf-theme-toggle:hover { color: var(--gd-text); border-color: currentColor; }
-.rf-theme-toggle-icon { width: 1rem; height: 1rem; border-radius: 50%; box-shadow: inset -0.34rem -0.12rem 0 0 currentColor; }
-html[data-theme="dark"] .rf-theme-toggle-icon { width: 0.6rem; height: 0.6rem; background: currentColor; box-shadow: 0 0 0 3px var(--gd-bg), 0 0 0 4.5px currentColor; }
+.rf-theme-toggle::before, .rf-theme-toggle::after { content: ""; position: absolute; transition: opacity 0.5s ease, transform 0.5s ease; }
+/* Day: two soft clouds on the right. */
+.rf-theme-toggle::before {
+  right: 0.45rem; top: 0.72rem; width: 0.8rem; height: 0.36rem; border-radius: 999px; background: #ffffff;
+  box-shadow: 0.28rem -0.2rem 0 -0.02rem #ffffff, -0.3rem 0.24rem 0 -0.06rem rgba(255, 255, 255, 0.8);
+}
+/* Night: three stars on the left. */
+.rf-theme-toggle::after {
+  left: 0.6rem; top: 0.45rem; width: 2px; height: 2px; border-radius: 50%; background: #fdf6ee; opacity: 0; transform: translateY(0.5rem);
+  box-shadow: 0.55rem 0.5rem 0 0 #fdf6ee, 1rem -0.05rem 0 -0.3px #fdf6ee;
+}
+.rf-theme-toggle-icon {
+  position: absolute; top: 0.2rem; left: 0.2rem; width: 1.35rem; height: 1.35rem; border-radius: 50%;
+  background: #f4a93a; box-shadow: 0 0 0 0.18rem rgba(244, 169, 58, 0.3);
+  transition: transform 0.5s cubic-bezier(0.5, 1.5, 0.5, 1), background 0.5s ease, box-shadow 0.5s ease;
+}
+.rf-theme-toggle:hover .rf-theme-toggle-icon { box-shadow: 0 0 0 0.28rem rgba(244, 169, 58, 0.3); }
+.rf-theme-toggle:focus-visible { outline: 2px solid var(--gd-accent); outline-offset: 3px; }
+html[data-theme="dark"] .rf-theme-toggle { background: linear-gradient(100deg, #1c3550, #0a1520 70%); box-shadow: inset 0 0 0 1px #2c4a60; }
+html[data-theme="dark"] .rf-theme-toggle::before { opacity: 0; transform: translateY(0.5rem); }
+html[data-theme="dark"] .rf-theme-toggle::after { opacity: 1; transform: none; }
+html[data-theme="dark"] .rf-theme-toggle-icon {
+  transform: translateX(1.75rem);
+  background: radial-gradient(circle at 34% 36%, #cfd8d8 0 14%, transparent 15%), radial-gradient(circle at 66% 62%, #cfd8d8 0 10%, transparent 11%), #fdf6ee;
+  box-shadow: 0 0 0 0.18rem rgba(253, 246, 238, 0.14);
+}
+html[data-theme="dark"] .rf-theme-toggle:hover .rf-theme-toggle-icon { box-shadow: 0 0 0 0.28rem rgba(253, 246, 238, 0.14); }
+@media (prefers-reduced-motion: reduce) { .rf-theme-toggle, .rf-theme-toggle::before, .rf-theme-toggle::after, .rf-theme-toggle-icon { transition: none; } }
 
 /* The dark side: the same night dive, all the way down the page. */
 html[data-theme="dark"] :is(.st-cell, .st-gal-cell, .st-car-cell) { background: var(--gd-surface); box-shadow: 0 0 0 1px var(--gd-border); }
@@ -361,6 +389,44 @@ html[data-theme="dark"] .st-turn[data-side="right"] .st-bubble { background: #fd
 html[data-theme="dark"] :is(.st-ord-num, .st-timeline:not([data-style]) .st-tl-year, .st-grid[data-cols="1"] .st-cell::before) { color: #ff8a66; }
 html[data-theme="dark"] .rf-footer { border-top: 1px solid #223746; }
 html[data-theme="dark"] .rf-announce { border-bottom: 1px solid #223746; }
+
+/* Links in running text: a thin underline of colour that fills up like a highlighter when pointed at. */
+.st-prose :is(p, li, td) a:not([class]) {
+  text-decoration: none; padding-inline: 0.08em; margin-inline: -0.08em; border-radius: 3px;
+  background: linear-gradient(rgba(20, 163, 179, 0.28), rgba(20, 163, 179, 0.28)) no-repeat 0 100% / 100% 0.12em;
+  transition: background-size 0.25s ease;
+}
+.st-prose :is(p, li, td) a:not([class]):is(:hover, :focus-visible) { background-size: 100% 100%; }
+html[data-theme="dark"] .st-prose :is(p, li, td) a:not([class]) { background-image: linear-gradient(rgba(60, 195, 208, 0.3), rgba(60, 195, 208, 0.3)); }
+
+/* Point at one card and its neighbours step back. Only where there is a pointer to point with. */
+@media (hover: hover) {
+  .st-grid:not([data-cols="1"]) .st-cell { transition: opacity 0.25s ease, transform 0.25s ease; }
+  .st-grid:not([data-cols="1"]) .st-cells:has(.st-cell:hover) .st-cell:not(:hover) { opacity: 0.5; }
+  .st-grid:not([data-cols="1"]) .st-cell:hover { transform: translateY(-3px); }
+}
+
+/* The main hero button wears a slowly turning ring of the site's two colours. */
+@property --ej-turn { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.st-hero a.st-hero-btn.st-hero-btn-primary {
+  border: 2px solid transparent;
+  background: linear-gradient(#fdf6ee, #fdf6ee) padding-box, conic-gradient(from var(--ej-turn), #3cc3d0, #fdf6ee 25%, #ff8a66 50%, #fdf6ee 75%, #3cc3d0) border-box;
+}
+@keyframes ej-turn { to { --ej-turn: 360deg; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .st-hero a.st-hero-btn.st-hero-btn-primary { animation: ej-turn 5s linear infinite; }
+  /* Switching light and dark is a fade, not a flash. */
+  body, .rf-header, .rf-main section { transition: background-color 0.45s ease, color 0.45s ease; }
+  /* The rule above each step of an index draws itself in as the step scrolls into view. */
+  @supports (animation-timeline: view()) {
+    .st-timeline:not([data-style]) .st-tl-row { border-top-color: transparent; position: relative; }
+    .st-timeline:not([data-style]) .st-tl-row::before {
+      content: ""; position: absolute; top: -1px; left: 0; width: 100%; height: 2px; background: #c6472a; transform-origin: 0 50%;
+      animation: ej-progress linear both; animation-timeline: view(); animation-range: entry 20% cover 40%;
+    }
+  }
+}
 
 /* The roster is body copy, not fine print. */
 .st-person-body { font-size: 0.95rem; }
