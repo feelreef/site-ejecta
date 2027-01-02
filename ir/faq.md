@@ -32,4 +32,4 @@ We do, today: it is private, inside feelreef's GitHub organisation, and even han
 
 ## The long version
 %% sitetile: cta button="Read the manual"→/leaving-reef %%
-Every step with the real file and tool names. [The demo](/demo) rebuilds this site from its own markdown, and [every coral](/corals) shows the format's whole vocabulary.
+Every step with the real file and tool names. [The demo](/demo) rebuilds this site from its own markdown, and [every CORAL](/corals) shows the format's whole vocabulary.
