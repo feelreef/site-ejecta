@@ -258,6 +258,9 @@ section[data-surface="shore"] .st-cell { border-top: 3px solid #c6472a; }
 .st-turn[data-side="right"] .st-turn-who { background: #0d7883; }
 .st-bubble { box-shadow: 0 10px 28px -18px rgba(26, 42, 58, 0.25); }
 .st-turn[data-side="right"] .st-bubble { background: #0f1e2b; color: #fdf6ee; border-color: #0f1e2b; }
+/* The bubble's tail is two small triangles; they take the bubble's colour, or the tail shows up as a white notch. */
+.st-turn[data-side="right"] .st-bubble::before, .st-turn[data-side="right"] .st-bubble::after { border-left-color: #0f1e2b; }
+.st-bubble { border-radius: 14px; }
 
 /* Tables keep a readable width; the header row is tinted. */
 .st-prose > .st-table { max-width: 52rem; }
@@ -386,6 +389,7 @@ html[data-theme="dark"] .st-quote.st-callout-warning { background: #33201b; }
 html[data-theme="dark"] .st-quote.st-callout-warning > p:first-child { color: #ff9d7d; }
 html[data-theme="dark"] .st-table th { background: #0f2c35; }
 html[data-theme="dark"] .st-turn[data-side="right"] .st-bubble { background: #fdf6ee; color: #0f1e2b; border-color: #fdf6ee; }
+html[data-theme="dark"] .st-turn[data-side="right"] .st-bubble::before, html[data-theme="dark"] .st-turn[data-side="right"] .st-bubble::after { border-left-color: #fdf6ee; }
 html[data-theme="dark"] :is(.st-ord-num, .st-timeline:not([data-style]) .st-tl-year, .st-grid[data-cols="1"] .st-cell::before) { color: #ff8a66; }
 html[data-theme="dark"] .rf-footer { border-top: 1px solid #223746; }
 html[data-theme="dark"] .rf-announce { border-bottom: 1px solid #223746; }
