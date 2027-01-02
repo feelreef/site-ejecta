@@ -7,7 +7,7 @@ image: /share.png
 
 ## What plain markdown draws
 %% sitetile: hero %%
-[Every coral](/corals) shows the fourteen section types. This page is the other half: what the renderer does with ordinary markdown inside a section, before you name any layout at all. Each specimen is followed by the text that produced it.
+[Every CORAL](/corals) shows the fourteen section types. This page is the other half: what the renderer does with ordinary markdown inside a section, before you name any layout at all. Each specimen is followed by the text that produced it.
 
 ## On this page
 %% sitetile: tagcloud %%
@@ -123,5 +123,5 @@ End a heading with an id in braces and that id is the address of the section: `#
 ```
 
 ## The section types
-%% sitetile: cta button="Every coral"→/corals %%
+%% sitetile: cta button="Every CORAL"→/corals %%
 Fourteen layouts, each used once, each with its markdown printed underneath.
