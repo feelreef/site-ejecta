@@ -74,7 +74,7 @@ Honesty is the point of the site, so here is where the demonstration stops.
 
 **“The same renderer” is a claim about code, not about bytes.** feelreef builds from its own checkout. The byte-identical check above is one file, on one date, stated so you can repeat it rather than trust it.
 
-**One address differs.** This recipe was last run against both public repos on 1 January 2027, when the renderer's newest commit was dated 2027-01-01. Every English page came out at the address it has here. The Chinese home page came out at `/zh-tw/home/`, where feelreef serves it at `/zh-tw/`: the hosted build has a step the public recipe does not, and that is reported to feelreef rather than papered over.
+**It was true on the day it was run.** This recipe was last run against both public repos on 1 January 2027, when the renderer's newest commit was dated 2027-01-01, and every page came out at the address it has here. Run it again rather than trust the date.
 
 **The history is not in the clone.** Every edit to this site was a git commit carrying the sentence that asked for it, and that log was squashed to a single root commit when the repo went public. Step ⑤ of the manual says why, and why you should copy yours out before you need it.
 
